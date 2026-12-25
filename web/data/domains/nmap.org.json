@@ -1,6 +1,6 @@
 {
   "domain": "nmap.org",
-  "queried_at": "2026-12-24T08:18:45Z",
+  "queried_at": "2026-12-25T08:35:24Z",
   "cached": false,
   "method": "http_fallback",
   "aggression": 3,
@@ -69,5 +69,5 @@
   ],
   "display_name": null,
   "display_loc": null,
-  "last_refreshed": "2026-12-24T08:18:45Z"
+  "last_refreshed": "2026-12-25T08:35:24Z"
 }
